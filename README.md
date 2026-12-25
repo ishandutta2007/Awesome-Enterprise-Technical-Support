@@ -28,6 +28,7 @@ Contributions welcome! Open a PR to add or update entries. Keep descriptions fac
 - [☁️ SaaS / Hosted Platforms](#️-saas--hosted-platforms)
 - [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
 - [🤝 How to Contribute](#-how-to-contribute)
+- [💖 Support](#-support)
 - [⭐ Star History](#-star-history)
 - [⚠️ Disclaimer](#️-disclaimer)
 
@@ -154,6 +155,16 @@ The global **Enterprise Technical Support & IT Service Management (ITSM)** softw
 1. Fork this repository.
 2. Add or update an entry in alphabetical/sorted order with a factual description, pricing/free-tier details (for SaaS), or GitHub star badge (for Open Source).
 3. Open a Pull Request!
+
+---
+
+## 💖 Support
+
+Thank you for visiting and using this curated directory! If you found this list helpful, please consider:
+- ⭐ **Starring** the repository to help others discover it
+- 🍴 **Forking** it to customize or contribute back
+- 📢 **Sharing** it with your team, SREs, and support engineering community
+- ☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)** to support ongoing maintenance and curation
 
 ---
 
