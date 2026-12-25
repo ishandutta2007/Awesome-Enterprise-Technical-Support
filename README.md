@@ -59,7 +59,7 @@ The global **Enterprise Technical Support & IT Service Management (ITSM)** softw
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted by GitHub Stars_Count (descending).*
+*Sorted by GitHub_Stars_Count (descending).*
 
 - **[n8n (`n8n-io/n8n`)](https://github.com/n8n-io/n8n)** [![GitHub_Stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
   Self-hostable workflow automation engine connecting support ticket webhooks to CRM customer context, log lookups, AI auto-tagging, Slack escalations, and SLA breach alerts.
@@ -153,7 +153,7 @@ The global **Enterprise Technical Support & IT Service Management (ITSM)** softw
 ## 🤝 How to Contribute
 
 1. Fork this repository.
-2. Add or update an entry in alphabetical/sorted order with a factual description, pricing/free-tier details (for SaaS), or GitHub Stars_Badge (for Open Source).
+2. Add or update an entry in alphabetical/sorted order with a factual description, pricing/free-tier details (for SaaS), or GitHub_Stars_Badge (for Open Source).
 3. Open a Pull Request!
 
 ---
