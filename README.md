@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Oracle My Oracle Support & Oracle Service](https://oracle.com)**  
-
-  Enterprise technical support and customer service platform uniting omnichannel case management, knowledge bases, field service dispatch, and automated diagnostics for complex enterprise environments.
-
-
-
-- **[Zendesk](https://zendesk.com)**  
-
-  Industry-benchmark omnichannel customer and technical support SaaS uniting AI-powered ticketing, live chat, voice, SLA escalations, Help Center knowledge bases, and deep engineering integrations.
-
-
-
-- **[ServiceNow Customer Service Management & ITSM](https://servicenow.com)**  
-
-  Enterprise service management platform connecting customer support cases directly to IT Operations, engineering problem management, CMDB assets, and automated remediation workflows.
-
-
-
-- **[Freshdesk (by Freshworks)](https://freshworks.com)**  
-
-  Cloud customer support and ticketing platform featuring Freddy AI triage, team collision detection, SLA management, community forums, and omnichannel messaging.
-
-
-
-- **[Atlassian Jira Service Management (JSM)](https://atlassian.com)**  
-
-  Collaborative IT and technical support desk bridging customer support queues directly with Jira Software engineering issues, Confluence knowledge bases, and Opsgenie incident management.
-
-
-
-- **[Intercom](https://intercom.com)**  
-
-  AI-first customer service and conversational support platform featuring the Fin AI Agent, embeddable product messengers, proactive product tours, and real-time inbox triage.
-
-
-
-- **[Salesforce Service Cloud](https://salesforce.com)**  
-
-  Enterprise customer service CRM uniting omnichannel case routing, Agentforce autonomous AI agents, knowledge management, field service, and full Customer 360 account context.
-
-
-
-- **[PagerDuty](https://pagerduty.com)**  
-
-  Real-time digital operations and incident management platform automating on-call schedules, multi-channel escalation policies, AIOps alert grouping, and customer-facing incident response.
-
-
-
-- **[DevRev](https://devrev.ai)**  
-
-  AI-native support and product engineering platform linking customer support tickets, product usage telemetry, and developer issues in a unified knowledge graph.
-
-
-
-- **[Plain](https://plain.com)**  
-
-  Modern, API-first B2B technical support platform engineered for developer-focused companies with linear-speed keyboard workflows, Slack/Discord/Teams threads, and custom customer cards.
+| Product | Description | Starting Price | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Oracle My Oracle Support & Oracle Service](https://oracle.com)** | Enterprise technical support and customer service platform uniting omnichannel case management, knowledge bases, field service dispatch, and automated diagnostics. | Quote-based (no public list price; custom enterprise licensing) | No dedicated Service Cloud SaaS trial; OCI Free Tier offers $300 in credits for 30 days + Always Free small compute/20 GB DB limits | $67.4B annual revenue (FY2026) |
+| **[Salesforce Service Cloud](https://salesforce.com)** | Enterprise customer service CRM uniting omnichannel case routing, Agentforce autonomous AI agents, knowledge management, field service, and Customer 360 context. | $25/user/month (Starter Suite) | 30-day free trial (sandbox with limited user seats & capped AI/data usage; no forever-free plan) | $41.53B annual revenue (FY2026; $45.31B TTM) |
+| **[ServiceNow Customer Service Management & ITSM](https://servicenow.com)** | Enterprise service management platform connecting customer support cases directly to IT Operations, engineering problem management, CMDB assets, and automated workflows. | ~$70–$100+/fulfiller/month (Foundation estimate; custom multi-year quote) | No production free trial; free Personal Developer Instance (PDI) for learning/testing only (hibernates after 10 days inactivity, no business use) | $13.28B annual revenue (FY2025; $15.43B TTM) |
+| **[Atlassian Jira Service Management (JSM)](https://atlassian.com)** | Collaborative IT and technical support desk bridging customer support queues directly with Jira Software engineering issues, Confluence knowledge bases, and incident management. | $21.50/agent/month (Standard) | Forever-free plan: up to 3 agents, unlimited portal customers, 2 GB storage, ~1,250 monthly automation steps | $6.57B annual revenue |
+| **[Zendesk](https://zendesk.com)** | Industry-benchmark omnichannel customer and technical support SaaS uniting AI-powered ticketing, live chat, voice, SLA escalations, and Help Center knowledge bases. | $19/agent/month billed annually ($25 monthly) for Support Team; $55/agent/month for Suite Team | 14-day free trial (defaults to Suite Professional features; no forever-free plan) | ~$2B ARR ($10.2B acquisition valuation) |
+| **[Freshdesk (by Freshworks)](https://freshworks.com)** | Cloud customer support and ticketing platform featuring Freddy AI triage, team collision detection, SLA management, community forums, and omnichannel messaging. | $19/agent/month billed annually (Growth); $29/agent/month for Freshdesk Omni | Free program capped at 1–2 agents (time-limited/restricted; lacks multi-product, custom roles, and advanced automation) | $838.8M annual revenue (FY2025; $1B+ ARR in 2026) |
+| **[PagerDuty](https://pagerduty.com)** | Real-time digital operations and incident management platform automating on-call schedules, multi-channel escalation policies, AIOps alert grouping, and incident response. | $21/user/month billed annually ($25 monthly) for Professional | 14-day free trial; legacy free plan (up to 5 users, 1 schedule, 1 escalation policy, 100 SMS/phone alerts/mo) phased out for new signups | $492.5M annual revenue (FY2026) |
+| **[Intercom](https://intercom.com)** | AI-first customer service and conversational support platform featuring the Fin AI Agent, embeddable product messengers, proactive product tours, and real-time inbox triage. | $29/seat/month billed annually ($39 monthly) for Essential + $0.99 per Fin AI resolution | 14-day free trial (no credit card required; no forever-free plan; 0 Lite seats on Essential) | ~$400M ARR ($3.6B Salesforce acquisition) |
+| **[DevRev](https://devrev.ai)** | AI-native support and product engineering platform linking customer support tickets, product usage telemetry, and developer issues in a unified knowledge graph. | Free entry tier (Mini); Pro/Max/Enterprise via custom consumption-based quote | Forever-free Mini tier (basic conversational workflows, team search, mobile/desktop apps; metered AI agent & ticket volume limits) | ~$100M est. revenue ($1.15B valuation) |
+| **[Plain](https://plain.com)** | Modern, API-first B2B technical support platform engineered for developer-focused companies with keyboard workflows, Slack/Discord/Teams threads, and custom customer cards. | $45/user/month billed annually ($55 monthly) for Foundation (up to 5 seats, 1,000 AI credits/mo) | 7-day free trial on all plans (no credit card required; unlimited free viewer seats; no forever-free plan) | $21M total funding (Series A; valuation undisclosed) |
 
 
 
