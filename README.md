@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Enterprise-Technical-Support/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Enterprise-Technical-Support?style=flat-square&color=gold" alt="GitHub Stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Enterprise-Technical-Support/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Enterprise-Technical-Support?style=flat-square&color=gold" alt="GitHub_Stars" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Enterprise-Technical-Support/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome" /></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
@@ -59,93 +59,93 @@ The global **Enterprise Technical Support & IT Service Management (ITSM)** softw
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted by GitHub star count (descending).*
+*Sorted by GitHub Stars_Count (descending).*
 
-- **[n8n (`n8n-io/n8n`)](https://github.com/n8n-io/n8n)** [![GitHub stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
+- **[n8n (`n8n-io/n8n`)](https://github.com/n8n-io/n8n)** [![GitHub_Stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
   Self-hostable workflow automation engine connecting support ticket webhooks to CRM customer context, log lookups, AI auto-tagging, Slack escalations, and SLA breach alerts.
 
-- **[Dify (`langgenius/dify`)](https://github.com/langgenius/dify)** [![GitHub stars](https://img.shields.io/github/stars/langgenius/dify?style=social&color=white)](https://github.com/langgenius/dify/stargazers)  
+- **[Dify (`langgenius/dify`)](https://github.com/langgenius/dify)** [![GitHub_Stars](https://img.shields.io/github/stars/langgenius/dify?style=social&color=white)](https://github.com/langgenius/dify/stargazers)  
   Leading open-source LLM app development and AI agent platform enabling technical support teams to deploy RAG-powered support bots grounded in product docs and past ticket resolutions.
 
-- **[RustDesk (`rustdesk/rustdesk`)](https://github.com/rustdesk/rustdesk)** [![GitHub stars](https://img.shields.io/github/stars/rustdesk/rustdesk?style=social&color=white)](https://github.com/rustdesk/rustdesk/stargazers)  
+- **[RustDesk (`rustdesk/rustdesk`)](https://github.com/rustdesk/rustdesk)** [![GitHub_Stars](https://img.shields.io/github/stars/rustdesk/rustdesk?style=social&color=white)](https://github.com/rustdesk/rustdesk/stargazers)  
   Open-source remote desktop software enabling technical support engineers to run secure, self-hosted remote screen-sharing and troubleshooting sessions.
 
-- **[Uptime Kuma (`louislam/uptime-kuma`)](https://github.com/louislam/uptime-kuma)** [![GitHub stars](https://img.shields.io/github/stars/louislam/uptime-kuma?style=social&color=white)](https://github.com/louislam/uptime-kuma/stargazers)  
+- **[Uptime Kuma (`louislam/uptime-kuma`)](https://github.com/louislam/uptime-kuma)** [![GitHub_Stars](https://img.shields.io/github/stars/louislam/uptime-kuma?style=social&color=white)](https://github.com/louislam/uptime-kuma/stargazers)  
   Popular self-hosted synthetic monitoring tool and public/private customer status-page platform keeping users informed during technical incidents and scheduled maintenance.
 
-- **[Apache Superset (`apache/superset`)](https://github.com/apache/superset)** [![GitHub stars](https://img.shields.io/github/stars/apache/superset?style=social&color=white)](https://github.com/apache/superset/stargazers)  
+- **[Apache Superset (`apache/superset`)](https://github.com/apache/superset)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/superset?style=social&color=white)](https://github.com/apache/superset/stargazers)  
   Enterprise-ready open-source business intelligence and data visualization platform for building custom SLA, ticket volume, and CSAT analytics dashboards.
 
-- **[Plane (`makeplane/plane`)](https://github.com/makeplane/plane)** [![GitHub stars](https://img.shields.io/github/stars/makeplane/plane?style=social&color=white)](https://github.com/makeplane/plane/stargazers)  
+- **[Plane (`makeplane/plane`)](https://github.com/makeplane/plane)** [![GitHub_Stars](https://img.shields.io/github/stars/makeplane/plane?style=social&color=white)](https://github.com/makeplane/plane/stargazers)  
   Open-source engineering issue tracker and project management suite ideal for escalating verified customer bug reports directly into engineering sprints.
 
-- **[Chatwoot (`chatwoot/chatwoot`)](https://github.com/chatwoot/chatwoot)** [![GitHub stars](https://img.shields.io/github/stars/chatwoot/chatwoot?style=social&color=white)](https://github.com/chatwoot/chatwoot/stargazers)  
+- **[Chatwoot (`chatwoot/chatwoot`)](https://github.com/chatwoot/chatwoot)** [![GitHub_Stars](https://img.shields.io/github/stars/chatwoot/chatwoot?style=social&color=white)](https://github.com/chatwoot/chatwoot/stargazers)  
   Flagship open-source omnichannel customer engagement and technical support platform (Zendesk/Intercom alternative) uniting live chat widgets, email, WhatsApp, Slack, API channels, and Help Center portals.
 
-- **[Outline (`outline/outline`)](https://github.com/outline/outline)** [![GitHub stars](https://img.shields.io/github/stars/outline/outline?style=social&color=white)](https://github.com/outline/outline/stargazers)  
+- **[Outline (`outline/outline`)](https://github.com/outline/outline)** [![GitHub_Stars](https://img.shields.io/github/stars/outline/outline?style=social&color=white)](https://github.com/outline/outline/stargazers)  
   Modern open-source knowledge base and team wiki ideal for hosting public/internal technical troubleshooting guides, runbooks, and self-service FAQs.
 
-- **[Onyx (`onyx-dot-app/onyx`)](https://github.com/onyx-dot-app/onyx)** [![GitHub stars](https://img.shields.io/github/stars/onyx-dot-app/onyx?style=social&color=white)](https://github.com/onyx-dot-app/onyx/stargazers)  
+- **[Onyx (`onyx-dot-app/onyx`)](https://github.com/onyx-dot-app/onyx)** [![GitHub_Stars](https://img.shields.io/github/stars/onyx-dot-app/onyx?style=social&color=white)](https://github.com/onyx-dot-app/onyx/stargazers)  
   Open-source enterprise AI search and RAG assistant connecting to Slack, Jira, Confluence, and GitHub to power internal and customer-facing technical support answers.
 
-- **[UVdesk (`uvdesk/community-skeleton`)](https://github.com/uvdesk/community-skeleton)** [![GitHub stars](https://img.shields.io/github/stars/uvdesk/community-skeleton?style=social&color=white)](https://github.com/uvdesk/community-skeleton/stargazers)  
+- **[UVdesk (`uvdesk/community-skeleton`)](https://github.com/uvdesk/community-skeleton)** [![GitHub_Stars](https://img.shields.io/github/stars/uvdesk/community-skeleton?style=social&color=white)](https://github.com/uvdesk/community-skeleton/stargazers)  
   Open-source e-commerce and enterprise helpdesk ticketing system built on Symfony PHP offering automated mailbox workflows, knowledge bases, and multi-channel customer support.
 
-- **[BookStack (`BookStackApp/BookStack`)](https://github.com/BookStackApp/BookStack)** [![GitHub stars](https://img.shields.io/github/stars/BookStackApp/BookStack?style=social&color=white)](https://github.com/BookStackApp/BookStack/stargazers)  
+- **[BookStack (`BookStackApp/BookStack`)](https://github.com/BookStackApp/BookStack)** [![GitHub_Stars](https://img.shields.io/github/stars/BookStackApp/BookStack?style=social&color=white)](https://github.com/BookStackApp/BookStack/stargazers)  
   Simple, self-hosted open-source documentation and knowledge base platform structured as books, chapters, and pages for technical support teams.
 
-- **[Cachet (`cachethq/cachet`)](https://github.com/cachethq/cachet)** [![GitHub stars](https://img.shields.io/github/stars/cachethq/cachet?style=social&color=white)](https://github.com/cachethq/cachet/stargazers)  
+- **[Cachet (`cachethq/cachet`)](https://github.com/cachethq/cachet)** [![GitHub_Stars](https://img.shields.io/github/stars/cachethq/cachet?style=social&color=white)](https://github.com/cachethq/cachet/stargazers)  
   Self-hosted open-source status page system providing component health tracking, incident timeline updates, and subscriber webhook/email notifications.
 
-- **[Gatus (`TwiN/gatus`)](https://github.com/TwiN/gatus)** [![GitHub stars](https://img.shields.io/github/stars/TwiN/gatus?style=social&color=white)](https://github.com/TwiN/gatus/stargazers)  
+- **[Gatus (`TwiN/gatus`)](https://github.com/TwiN/gatus)** [![GitHub_Stars](https://img.shields.io/github/stars/TwiN/gatus?style=social&color=white)](https://github.com/TwiN/gatus/stargazers)  
   Automated developer-oriented health dashboard and status page supporting HTTP, ICMP, TCP, and DNS checks with Slack/PagerDuty alerting.
 
-- **[Keep (`keephq/keep`)](https://github.com/keephq/keep)** [![GitHub stars](https://img.shields.io/github/stars/keephq/keep?style=social&color=white)](https://github.com/keephq/keep/stargazers)  
+- **[Keep (`keephq/keep`)](https://github.com/keephq/keep)** [![GitHub_Stars](https://img.shields.io/github/stars/keephq/keep?style=social&color=white)](https://github.com/keephq/keep/stargazers)  
   Modern open-source AIOps and alert correlation hub deduplicating, enriching, and routing alerts from Prometheus, Datadog, Sentry, and Grafana into support and SRE incident channels.
 
-- **[GLPI (`glpi-project/glpi`)](https://github.com/glpi-project/glpi)** [![GitHub stars](https://img.shields.io/github/stars/glpi-project/glpi?style=social&color=white)](https://github.com/glpi-project/glpi/stargazers)  
+- **[GLPI (`glpi-project/glpi`)](https://github.com/glpi-project/glpi)** [![GitHub_Stars](https://img.shields.io/github/stars/glpi-project/glpi?style=social&color=white)](https://github.com/glpi-project/glpi/stargazers)  
   Industry-standard open-source IT Service Management (ITSM) and CMDB suite for incident, problem, change, and IT asset management.
 
-- **[Zammad (`zammad/zammad`)](https://github.com/zammad/zammad)** [![GitHub stars](https://img.shields.io/github/stars/zammad/zammad?style=social&color=white)](https://github.com/zammad/zammad/stargazers)  
+- **[Zammad (`zammad/zammad`)](https://github.com/zammad/zammad)** [![GitHub_Stars](https://img.shields.io/github/stars/zammad/zammad?style=social&color=white)](https://github.com/zammad/zammad/stargazers)  
   Enterprise-grade open-source helpdesk and technical support ticketing system written in Ruby and TypeScript featuring full-text search, granular SLA escalation rules, and telephony integration.
 
-- **[Redmine (`redmine/redmine`)](https://github.com/redmine/redmine)** [![GitHub stars](https://img.shields.io/github/stars/redmine/redmine?style=social&color=white)](https://github.com/redmine/redmine/stargazers)  
+- **[Redmine (`redmine/redmine`)](https://github.com/redmine/redmine)** [![GitHub_Stars](https://img.shields.io/github/stars/redmine/redmine?style=social&color=white)](https://github.com/redmine/redmine/stargazers)  
   Flexible open-source project management and issue tracking web application widely used for bug tracking and engineering escalation workflows.
 
-- **[Papercups (`papercups-io/papercups`)](https://github.com/papercups-io/papercups)** [![GitHub stars](https://img.shields.io/github/stars/papercups-io/papercups?style=social&color=white)](https://github.com/papercups-io/papercups/stargazers)  
+- **[Papercups (`papercups-io/papercups`)](https://github.com/papercups-io/papercups)** [![GitHub_Stars](https://img.shields.io/github/stars/papercups-io/papercups?style=social&color=white)](https://github.com/papercups-io/papercups/stargazers)  
   Open-source conversational live-chat and customer messaging widget built with Elixir and React for real-time in-app technical support.
 
-- **[FreeScout (`freescout-help-desk/freescout`)](https://github.com/freescout-help-desk/freescout)** [![GitHub stars](https://img.shields.io/github/stars/freescout-help-desk/freescout?style=social&color=white)](https://github.com/freescout-help-desk/freescout/stargazers)  
+- **[FreeScout (`freescout-help-desk/freescout`)](https://github.com/freescout-help-desk/freescout)** [![GitHub_Stars](https://img.shields.io/github/stars/freescout-help-desk/freescout?style=social&color=white)](https://github.com/freescout-help-desk/freescout/stargazers)  
   Ultra-lightweight, self-hosted open-source PHP/Laravel shared inbox and helpdesk (Help Scout alternative) featuring seamless email threading, collision detection, and saved replies.
 
-- **[Fider (`getfider/fider`)](https://github.com/getfider/fider)** [![GitHub stars](https://img.shields.io/github/stars/getfider/fider?style=social&color=white)](https://github.com/getfider/fider/stargazers)  
+- **[Fider (`getfider/fider`)](https://github.com/getfider/fider)** [![GitHub_Stars](https://img.shields.io/github/stars/getfider/fider?style=social&color=white)](https://github.com/getfider/fider/stargazers)  
   Clean, self-hosted open-source customer feedback and feature-request voting portal closing the loop between technical support teams and product roadmaps.
 
-- **[osTicket (`osTicket/osTicket`)](https://github.com/osTicket/osTicket)** [![GitHub stars](https://img.shields.io/github/stars/osTicket/osTicket?style=social&color=white)](https://github.com/osTicket/osTicket/stargazers)  
+- **[osTicket (`osTicket/osTicket`)](https://github.com/osTicket/osTicket)** [![GitHub_Stars](https://img.shields.io/github/stars/osTicket/osTicket?style=social&color=white)](https://github.com/osTicket/osTicket/stargazers)  
   Battle-tested, widely deployed open-source support ticketing system routing email, web forms, and API inquiries into structured queues with custom forms, SLAs, and agent collision avoidance.
 
-- **[Grafana OnCall (`grafana/oncall`)](https://github.com/grafana/oncall)** [![GitHub stars](https://img.shields.io/github/stars/grafana/oncall?style=social&color=white)](https://github.com/grafana/oncall/stargazers)  
+- **[Grafana OnCall (`grafana/oncall`)](https://github.com/grafana/oncall)** [![GitHub_Stars](https://img.shields.io/github/stars/grafana/oncall?style=social&color=white)](https://github.com/grafana/oncall/stargazers)  
   Developer-first open-source incident response and on-call management engine (PagerDuty/Opsgenie alternative) supporting multi-step escalation chains and Slack/Telegram/SMS/phone alerts.
 
-- **[Chaskiq (`chaskiq/chaskiq`)](https://github.com/chaskiq/chaskiq)** [![GitHub stars](https://img.shields.io/github/stars/chaskiq/chaskiq?style=social&color=white)](https://github.com/chaskiq/chaskiq/stargazers)  
+- **[Chaskiq (`chaskiq/chaskiq`)](https://github.com/chaskiq/chaskiq)** [![GitHub_Stars](https://img.shields.io/github/stars/chaskiq/chaskiq?style=social&color=white)](https://github.com/chaskiq/chaskiq/stargazers)  
   Open-source conversational marketing and live-chat customer support platform built on Ruby on Rails and React.
 
-- **[Frappe Helpdesk (`frappe/helpdesk`)](https://github.com/frappe/helpdesk)** [![GitHub stars](https://img.shields.io/github/stars/frappe/helpdesk?style=social&color=white)](https://github.com/frappe/helpdesk/stargazers)  
+- **[Frappe Helpdesk (`frappe/helpdesk`)](https://github.com/frappe/helpdesk)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/helpdesk?style=social&color=white)](https://github.com/frappe/helpdesk/stargazers)  
   Modern, fast open-source customer service ticketing system built with Vue and Frappe Framework offering SLA policies, automated ticket assignment, and knowledge base articles.
 
-- **[GoAlert (`target/goalert`)](https://github.com/target/goalert)** [![GitHub stars](https://img.shields.io/github/stars/target/goalert?style=social&color=white)](https://github.com/target/goalert/stargazers)  
+- **[GoAlert (`target/goalert`)](https://github.com/target/goalert)** [![GitHub_Stars](https://img.shields.io/github/stars/target/goalert?style=social&color=white)](https://github.com/target/goalert/stargazers)  
   Enterprise open-source on-call scheduling, automated escalation, and incident notification platform created at Target delivering voice, SMS, email, and webhook paging.
 
-- **[Astuto (`astuto/astuto`)](https://github.com/astuto/astuto)** [![GitHub stars](https://img.shields.io/github/stars/astuto/astuto?style=social&color=white)](https://github.com/astuto/astuto/stargazers)  
+- **[Astuto (`astuto/astuto`)](https://github.com/astuto/astuto)** [![GitHub_Stars](https://img.shields.io/github/stars/astuto/astuto?style=social&color=white)](https://github.com/astuto/astuto/stargazers)  
   Free, open-source, self-hosted customer feedback tool for collecting, organizing, and prioritizing user feature requests.
 
-- **[Statping-ng (`statping-ng/statping-ng`)](https://github.com/statping-ng/statping-ng)** [![GitHub stars](https://img.shields.io/github/stars/statping-ng/statping-ng?style=social&color=white)](https://github.com/statping-ng/statping-ng/stargazers)  
+- **[Statping-ng (`statping-ng/statping-ng`)](https://github.com/statping-ng/statping-ng)** [![GitHub_Stars](https://img.shields.io/github/stars/statping-ng/statping-ng?style=social&color=white)](https://github.com/statping-ng/statping-ng/stargazers)  
   Lightweight status page and monitoring server for websites and applications with Prometheus exporter and incident notifications.
 
-- **[Apache Guacamole (`apache/guacamole-client`)](https://github.com/apache/guacamole-client)** [![GitHub stars](https://img.shields.io/github/stars/apache/guacamole-client?style=social&color=white)](https://github.com/apache/guacamole-client/stargazers)  
+- **[Apache Guacamole (`apache/guacamole-client`)](https://github.com/apache/guacamole-client)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/guacamole-client?style=social&color=white)](https://github.com/apache/guacamole-client/stargazers)  
   Clientless HTML5 remote desktop gateway supporting VNC, RDP, and SSH for browser-based technical support troubleshooting.
 
-- **[iTop (`Combodo/iTop`)](https://github.com/Combodo/iTop)** [![GitHub stars](https://img.shields.io/github/stars/Combodo/iTop?style=social&color=white)](https://github.com/Combodo/iTop/stargazers)  
+- **[iTop (`Combodo/iTop`)](https://github.com/Combodo/iTop)** [![GitHub_Stars](https://img.shields.io/github/stars/Combodo/iTop?style=social&color=white)](https://github.com/Combodo/iTop/stargazers)  
   Open-source ITIL-compliant ITSM and CMDB platform providing customizable incident, problem, change, and configuration management.
 
 ---
@@ -153,7 +153,7 @@ The global **Enterprise Technical Support & IT Service Management (ITSM)** softw
 ## 🤝 How to Contribute
 
 1. Fork this repository.
-2. Add or update an entry in alphabetical/sorted order with a factual description, pricing/free-tier details (for SaaS), or GitHub star badge (for Open Source).
+2. Add or update an entry in alphabetical/sorted order with a factual description, pricing/free-tier details (for SaaS), or GitHub Stars_Badge (for Open Source).
 3. Open a Pull Request!
 
 ---
@@ -177,3 +177,12 @@ Thank you for visiting and using this curated directory! If you found this list 
 ## ⚠️ Disclaimer
 
 Pricing, free-tier limits, and company revenue/valuation figures are compiled from publicly available vendor documentation and financial reports as of December 2026 and are subject to change.
+
+## ⭐ Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-Enterprise-Technical-Support&Timeline" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-Enterprise-Technical-Support_growth.svg">
+    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-Enterprise-Technical-Support_growth.svg">
+  </picture>
+</a>
